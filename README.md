@@ -54,5 +54,5 @@ Physical testing of the final PCB remains open. The one-second update time is a 
 
 ---
 
-**Gabriel Huayunga Navarro · Kiymora Thompson · Lillie Vaks**  
+**· Kiymora Thompson · Lillie Vaks**  
 New Jersey Institute of Technology · ECET 230
