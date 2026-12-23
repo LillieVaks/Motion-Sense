@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Motion_Sense_Footprints")(type "KiCad")(uri "${KIPRJMOD}/Motion_Sense_Footprints.pretty")(options "")(descr "Bundled Motion_Sense footprints")))

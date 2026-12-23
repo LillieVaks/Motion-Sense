@@ -1,0 +1,21 @@
+** Drc report for Motion_Sense_RevG.kicad_pcb **
+** Created on 2026-12-22T20:59:24 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 1 Footprint errors **
+[net_conflict]: Pad net (/VUSB) doesn't match net given by schematic (unconnected-(C7-Pad1))
+    Local override; warning
+    @(171.9380 mm, 113.0390 mm): Pad 1 [/VUSB] of C7 on F.Cu
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

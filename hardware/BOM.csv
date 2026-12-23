@@ -1,0 +1,61 @@
+Reference,Qty,Value / assembly,PCB footprint / interface,Manufacturer,MPN,Order link (catalog search if not product page),Specification / procurement caveat
+J5,1,USB-C power only,Motion_Sense_Footprints:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,GCT,USB4125-GF-A,https://www.digikey.com/en/products/detail/gct/USB4125-GF-A/13547388,6 power/CC contacts SMT; THT shell anchors; dedicated adapter only
+R5,1,5.1k 1%,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-075K1L,https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L,"1%, 0805, 1/8 W"
+R6,1,5.1k 1%,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-075K1L,https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L,"1%, 0805, 1/8 W"
+U2,1,Adafruit PowerBoost 1000C (wired module),Motion_Sense_Footprints:PinHeader_1x07_P2.54mm_Vertical,Samtec,TSW-107-07-G-S,https://www.digikey.com/en/products/result?keywords=TSW-107-07-G-S,Carrier header only; wire to named PowerBoost pads; not module mounting footprint
+TP1,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+C7,1,10uF / 16V,Motion_Sense_Footprints:C_1210_3225Metric,Murata,GRM32ER71C106KA01L,https://www.digikey.com/en/products/result?keywords=GRM32ER71C106KA01L,10uF X7R 16V 1210; check effective capacitance at DC bias
+J4,1,Protected 1S LiPo 3.7V,Motion_Sense_Footprints:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,JST,B2B-PH-K-S(LF)(SN),https://www.digikey.com/en/products/result?keywords=B2B-PH-K-S%28LF%29%28SN%29,Verify actual battery connector polarity; protected battery separate
+TP2,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+TP5,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+TP4,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+C6,1,10uF / 16V bulk,Motion_Sense_Footprints:C_1210_3225Metric,Murata,GRM32ER71C106KA01L,https://www.digikey.com/en/products/result?keywords=GRM32ER71C106KA01L,10uF X7R 16V 1210; check effective capacitance at DC bias
+C8,1,100nF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+TP3,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+U1,1,ATmega328P-PU (DIP-28),Motion_Sense_Footprints:DIP-28_W7.62mm,Microchip,ATMEGA328P-PU,https://www.digikey.com/en/products/detail/microchip-technology/ATMEGA328P-PU/1914589,Original DIP-28 package; confirm supply availability
+DS1,1,HY1602E / HD44780-compatible,Motion_Sense_Footprints:PinHeader_1x16_P2.54mm_Vertical,Samtec,TSW-116-07-G-S,https://www.digikey.com/en/products/result?keywords=TSW-116-07-G-S,Header to original HY1602E LCD; verify module pitch/order
+R7,1,100k E pull-down,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07100KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07100KL,"1%, 0805, 1/8 W"
+RV1,1,10k contrast,Motion_Sense_Footprints:Potentiometer_Bourns_3296W_Vertical,Bourns,3296W-1-103LF,https://www.digikey.com/en/products/result?keywords=3296W-1-103LF,Selected candidate; confirm stock and mechanical details before ordering
+R4,1,220R (verify backlight),Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07220RL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07220RL,"1%, 0805; R4 provisional backlight resistance"
+Y1,1,16MHz / CL=12pF,Motion_Sense_Footprints:Crystal_HC49-U_Vertical,ECS,ECS-160-12-4X-GM,https://www.digikey.com/en/products/detail/ecs-inc/ECS-160-12-4X-GM/18108720,"16 MHz fundamental, CL=12pF; verify fit and oscillator startup"
+C4,1,18pF C0G,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C180J5GACTU,https://www.digikey.com/en/products/result?keywords=C0805C180J5GACTU,"18 pF ±5%, C0G, 50V"
+C5,1,18pF C0G,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C180J5GACTU,https://www.digikey.com/en/products/result?keywords=C0805C180J5GACTU,"18 pF ±5%, C0G, 50V"
+C1,1,100nF VCC,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+C15,1,10uF / 16V,Motion_Sense_Footprints:C_1210_3225Metric,Murata,GRM32ER71C106KA01L,https://www.digikey.com/en/products/result?keywords=GRM32ER71C106KA01L,10uF X7R 16V 1210; check effective capacitance at DC bias
+C2,1,100nF AVCC,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+C3,1,100nF AREF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+J2,1,HC-SR04 outside,Motion_Sense_Footprints:PinHeader_1x04_P2.54mm_Vertical,Samtec,TSW-104-07-G-S,https://www.digikey.com/en/products/result?keywords=TSW-104-07-G-S,Header to external HC-SR04 module; verify orientation
+J3,1,HC-SR04 inside,Motion_Sense_Footprints:PinHeader_1x04_P2.54mm_Vertical,Samtec,TSW-104-07-G-S,https://www.digikey.com/en/products/result?keywords=TSW-104-07-G-S,Header to external HC-SR04 module; verify orientation
+TP6,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+TP7,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+C9,1,100nF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+C11,1,10uF / 16V,Motion_Sense_Footprints:C_1210_3225Metric,Murata,GRM32ER71C106KA01L,https://www.digikey.com/en/products/result?keywords=GRM32ER71C106KA01L,10uF X7R 16V 1210; check effective capacitance at DC bias
+R8,1,100k,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07100KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07100KL,"1%, 0805, 1/8 W"
+TP8,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+TP9,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+C10,1,100nF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+C12,1,10uF / 16V,Motion_Sense_Footprints:C_1210_3225Metric,Murata,GRM32ER71C106KA01L,https://www.digikey.com/en/products/result?keywords=GRM32ER71C106KA01L,10uF X7R 16V 1210; check effective capacitance at DC bias
+R9,1,100k,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07100KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07100KL,"1%, 0805, 1/8 W"
+J1,1,AVR 2x3 ISP,Motion_Sense_Footprints:PinHeader_2x03_P2.54mm_Vertical,Samtec,TSW-103-07-G-D,https://www.digikey.com/en/products/result?keywords=TSW-103-07-G-D,2x3 AVR ISP header; mark pin 1
+R3,1,10k,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-0710KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL,"1%, 0805, 1/8 W"
+TP10,1,TestPoint,Motion_Sense_Footprints:TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326,Through-hole miniature loop; clear clips and space
+R14,1,10k,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-0710KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL,"1%, 0805, 1/8 W"
+SW1,1,NO switch,Motion_Sense_Footprints:SW_PUSH_6mm,Omron,B3F-1000,https://www.digikey.com/en/products/result?keywords=B3F-1000,6mm momentary normally-open; verify terminal pair orientation
+C13,1,100nF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+R15,1,10k,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-0710KL,https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL,"1%, 0805, 1/8 W"
+SW2,1,NO switch,Motion_Sense_Footprints:SW_PUSH_6mm,Omron,B3F-1000,https://www.digikey.com/en/products/result?keywords=B3F-1000,6mm momentary normally-open; verify terminal pair orientation
+C14,1,100nF,Motion_Sense_Footprints:C_0805_2012Metric,KEMET,C0805C104K5RACTU,https://www.digikey.com/en/products/detail/kemet/C0805C104K5RACTU/411169,"100nF ±10%, X7R, 50V"
+R1,1,220R,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07220RL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07220RL,"1%, 0805, 1/8 W"
+D1,1,Green entry,Motion_Sense_Footprints:LED_0805_2012Metric,Kingbright,APT2012SGC,https://www.digikey.com/en/products/result?keywords=APT2012SGC,0805; check cathode orientation against pad 1
+R2,1,220R,Motion_Sense_Footprints:R_0805_2012Metric,YAGEO,RC0805FR-07220RL,https://www.digikey.com/en/products/result?keywords=RC0805FR-07220RL,"1%, 0805, 1/8 W"
+D2,1,Red exit/full,Motion_Sense_Footprints:LED_0805_2012Metric,Kingbright,APT2012SURCK,https://www.digikey.com/en/products/result?keywords=APT2012SURCK,0805; check cathode orientation against pad 1
+U2-MODULE,1,PowerBoost 1000C,External wired module,Adafruit,2465,https://www.adafruit.com/product/2465,"Retained original module; BAT, USB, GND, 5V, VS exposed; EN/LBO unused"
+BAT1,1,Protected rechargeable 1S LiPo 3.7V nominal,External to J4,Adafruit,2011 (candidate),https://www.adafruit.com/product/2011,Exact cell not specified; only use if manufacturer confirms 1A charge and appropriate discharge rating; match polarity
+LCD1,1,Original HY1602E 16x2 parallel LCD,External to DS1,Original manufacturer unconfirmed,HY1602E,https://www.adafruit.com/product/181,"Link is compatible candidate only, not verified identical; check supply, backlight, pitch and polarity first"
+SENSOR1/SENSOR2,2,HC-SR04 ultrasonic module,External to J2/J3,SparkFun (supplier),SEN-15569,https://www.sparkfun.com/ultrasonic-distance-sensor-hc-sr04.html,Verify actual sensor clone supply tolerance at 5.2V
+PS1,1,Dedicated 5V regulated USB-C source ≥2A; 3A advertised preferred,External to J5,Unselected,TBD,https://www.adafruit.com/category/581,"Select validated adapter; no PC ports, no dual inputs, no USB PD voltage negotiation"
+H1-H4 hardware,4,M3 insulating standoffs and screws,3.2 mm NPTH; 84 x 66 mm pitch,Generic,Select by parameters,,Check enclosure height and clearance; holes are not populated electrical parts
+HARNESS-OUT/IN,2,4-conductor keyed or labelled harness,"J2/J3 2.54 mm, remote HC-SR04",Generic,Select by parameters,,"Confirm termination at both modules, current rating, length and retention"
+HARNESS-LCD,1,16-conductor labelled ribbon/harness,DS1 2.54 mm header to LCD,Generic,Select by parameters,,Prefer short cable; verify orientation
+HARNESS-U2,1,7-position labelled power harness,U2 header to PowerBoost named pads,Generic,Select by parameters,,Size power/ground wires for module current; EN and LBO not connected
+CASE,1,Nonconductive indoor mounting enclosure or carrier,92 x 74 mm plus clearance and sensor mounts,Generic,Select after mechanical review,,Provide strain relief and ventilation; no fabricated enclosure claimed

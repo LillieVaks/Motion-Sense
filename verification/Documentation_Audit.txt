@@ -1,0 +1,5 @@
+PASS: all 50 schematic component references have BOM entries and matching footprint identifiers.
+Supplementary BOM rows (not schematic symbols): BAT1, CASE, H1-H4 hardware, HARNESS-LCD, HARNESS-OUT/IN, HARNESS-U2, LCD1, PS1, SENSOR1/SENSOR2, U2-MODULE
+PASS: 28 MCU pin-map entries match schematic nets (including NC and AREF).
+PASS: J2/J3 sensor, J4 battery, U2 power module, J1 ISP and DS1 LCD connector maps match schematic nets.
+Scope: digital source consistency only; no manufacturer part, footprint fit, power or physical test qualification.

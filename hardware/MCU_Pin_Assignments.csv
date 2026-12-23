@@ -1,0 +1,29 @@
+DIP physical pin,ATmega port,Arduino Uno alias,Schematic net,Function
+1,PC6,RESET,RESET,Input active low
+2,PD0,D0,NC,Unused; reset default input (no explicit pinMode)
+3,PD1,D1,NC,Unused; reset default input (no explicit pinMode)
+4,PD2,D2,LCD_RS,Output
+5,PD3,D3,LCD_E,Output
+6,PD4,D4,LCD_D4,Output
+7,VCC,—,+5V,Power
+8,GND,—,GND,Power return
+9,PB6,—,XTAL1,Crystal input
+10,PB7,—,XTAL2,Crystal output
+11,PD5,D5,LCD_D5,Output
+12,PD6,D6,LCD_D6,Output
+13,PD7,D7,LCD_D7,Output
+14,PB0,D8,OUT_TRIG,Output
+15,PB1,D9,OUT_ECHO,Input
+16,PB2,D10,NC,Unused; reset default input (no explicit pinMode)
+17,PB3,D11,MOSI,ISP
+18,PB4,D12,MISO,ISP
+19,PB5,D13,SCK,ISP
+20,AVCC,—,+5V,Power
+21,AREF,—,AREF,100nF to GND
+22,GND,—,GND,Power return
+23,PC0,A0/D14,IN_TRIG,Output
+24,PC1,A1/D15,IN_ECHO,Input
+25,PC2,A2/D16,BTN_UP,Input active low
+26,PC3,A3/D17,BTN_DOWN,Input active low
+27,PC4,A4/D18,LED_GRN,Output active high
+28,PC5,A5/D19,LED_RED,Output active high

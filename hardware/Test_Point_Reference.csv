@@ -1,0 +1,11 @@
+Ref,Net,Direct connection,Expected behavior (not measured),Purpose
+TP1,VUSB,"J5 VBUS, U2 USB",4.75–5.25 V with adapter; can be 0 V unplugged,USB input check
+TP2,VBAT,"J4+, U2 BAT",~3.0–4.2 V rechargeable cell; obey cell limits,Battery charge/discharge
+TP3,VSYS,U2 VS,Near battery with USB absent; near USB with USB attached; load-share drop varies,Accessible module VS pad; not regulated 5V
+TP4,+5V,U2 5V OUT,"Nominal 5.2 V, ripple under load; confirm all device limits",Regulated output
+TP5,GND,"J4−, U2 GND",0 V reference,Scope ground clip; short return
+TP6,OUT_TRIG,"U1 pin14, J2 pin2",Idle low; high pulse ≥10 µs,Outside sensor trigger
+TP7,OUT_ECHO,"U1 pin15, J2 pin3","High pulse ~58 µs/cm, 0 to supply logic",Outside echo; timeout possible
+TP8,IN_TRIG,"U1 pin23, J3 pin2",Idle low; high pulse ≥10 µs,Inside sensor trigger
+TP9,IN_ECHO,"U1 pin24, J3 pin3","High pulse ~58 µs/cm, 0 to supply logic",Inside echo; timeout possible
+TP10,RESET,"U1 pin1, J1 pin5","High near supply, low during ISP/reset",Check reset and programming

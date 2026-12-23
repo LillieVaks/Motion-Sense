@@ -1,0 +1,2 @@
+PASS: startup blocked, entry, exit, held sensors, zero floor, ambiguous order, timeout, gap, saturation, rollover, zone filtering, button debounce.
+PASS: full sketch host syntax/link/smoke test with simulated Arduino/LCD API; not an AVR target build.
