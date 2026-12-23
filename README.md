@@ -1,6 +1,6 @@
 # Motion Sense
 
-**Bidirectional occupancy counter** · NJIT ECET 230 · Fall 2026
+**Bidirectional occupancy motion sensor** · NJIT ECET 230 · Fall 2026
 
 [Design decisions](docs/Design_Decisions.md) · [Schematic](visuals/Motion_Sense_RevG_Schematic.pdf) · [Bill of materials](hardware/BOM.csv) · [Firmware](firmware/Motion_Sense) · [Test plan](docs/Testing.md)
 
