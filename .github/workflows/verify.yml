@@ -1,0 +1,20 @@
+name: Motion Sense firmware
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: sh tests/run_host_tests.sh
+      - uses: arduino/setup-arduino-cli@v2
+      - run: arduino-cli core update-index
+      - run: arduino-cli core install arduino:avr@1.8.6
+      - run: arduino-cli lib install LiquidCrystal@1.0.7
+      - run: sh firmware/build.sh
+      - name: Compile the three independent Uno experiments
+        run: |
+          for sketch in prototype/*/; do
+            arduino-cli compile --fqbn arduino:avr:uno "$sketch"
+          done
